@@ -1,0 +1,5 @@
+openai==1.109.1
+numpy>=2.1,<2.4
+python-dotenv>=1
+pydantic>=2,<3
+chess==1.11.2

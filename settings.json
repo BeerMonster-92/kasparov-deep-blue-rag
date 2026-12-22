@@ -1,0 +1,5 @@
+{
+  "EMBEDDING_MODEL": "Qwen3-Embedding-0.6B-Q8_0",
+  "DOCUMENT_PREFIX": "",
+  "QUERY_PREFIX": "Instruct: Given a chess question, retrieve game passages that answer it\nQuery: "
+}
